@@ -5,7 +5,7 @@ description = "CLI client for the Biotrackr chat agent over AG-UI (starter and s
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "msal==1.39.0",
     "rich==15.0.0",
 ]
@@ -14,7 +14,7 @@ dependencies = [
 biotrackr-chat = "biotrackr_client.cli:main"
 
 [dependency-groups]
-dev = ["ruff==0.17.1"]
+dev = ["ruff==0.17.6"]
 
 [build-system]
 requires = ["hatchling"]
